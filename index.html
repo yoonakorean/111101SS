@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>7-1 句子跟讀挑戰</title>
+<title>11-1 句子跟讀挑戰</title>
 <style>
 body { font-family: sans-serif; max-width: 600px; margin: auto; text-align: center; padding: 30px 15px; }
 #logo { width: 150px; max-width: 80%; margin-bottom: 10px; }
@@ -28,7 +28,7 @@ audio { width: 100%; max-width: 500px; margin: 0 auto; display: block; }
 </head>
 <body>
 <img id="logo" src="logo.png" alt="Logo">
-<div id="game-title">7-1 句子跟讀挑戰</div>
+<div id="game-title">11-1 句子跟讀挑戰</div>
 
 <div id="nickname-container">
   <div style="font-size:20px; font-weight:bold; margin-bottom:10px;">歡迎挑戰者到來</div>
@@ -71,18 +71,18 @@ audio { width: 100%; max-width: 500px; margin: 0 auto; display: block; }
 <script src="recorder.js"></script>
 <script>
 const questions = [
-{ audio: "audio/11070101S.mp3", text: "이 모자는 얼마예요?", keywords: "모자, 얼마" },
-{ audio: "audio/11070102S.mp3", text: "그 치마는 삼만 팔천 원이에요.", keywords: "치마, 가격" },
-{ audio: "audio/11070103S.mp3", text: "비빔밥은 구천칠백 원이에요.", keywords: "비빔밥, 가격" },
-{ audio: "audio/11070104S.mp3", text: "신발은 십만 팔천 원이에요.", keywords: "신발, 가격" },
-{ audio: "audio/11070105S.mp3", text: "원피스는 육만 삼천 원이에요.", keywords: "원피스, 가격" },
-{ audio: "audio/11070106S.mp3", text: "옷은 사만 오천 원이에요.", keywords: "옷, 가격" },
-{ audio: "audio/11070107S.mp3", text: "커피는 이천백 원이에요.", keywords: "커피, 가격" },
-{ audio: "audio/11070108S.mp3", text: "물은 천삼백 원이에요.", keywords: "물, 가격" },
-{ audio: "audio/11070109S.mp3", text: "바지는 만 오천 원이에요.", keywords: "바지, 가격" },
-{ audio: "audio/11070110S.mp3", text: "코트는 십칠만 육천 원이에요.", keywords: "코트, 가격" },
-{ audio: "audio/11070111S.mp3", text: "양말은 천이백 원이에요.", keywords: "양말, 가격" },
-{ audio: "audio/11070112S.mp3", text: "반지는 칠천백 원이에요.", keywords: "반지, 가격" }
+{ audio: "audio/11110101S.mp3", text: "손님이 저녁을 먹습니다.", keywords: "손님, 저녁, 먹다" },
+{ audio: "audio/11110102S.mp3", text: "할아버지가 낮잠을 잡니다.", keywords: "할아버지, 낮잠, 자다" },
+{ audio: "audio/11110103S.mp3", text: "학생들이 노래를 부릅니다.", keywords: "학생들, 노래, 부르다" },
+{ audio: "audio/11110104S.mp3", text: "아버지가 맥주를 마십니다.", keywords: "아버지, 맥주, 마시다" },
+{ audio: "audio/11110105S.mp3", text: "딸이 수영을 배웁니다.", keywords: "딸, 수영, 배우다" },
+{ audio: "audio/11110106S.mp3", text: "텔레비전을 자주 봅니다.", keywords: "텔레비전, 보다" },
+{ audio: "audio/11110107S.mp3", text: "내일 일을 합니다.", keywords: "내일, 일, 하다" },
+{ audio: "audio/11110108S.mp3", text: "오늘 빵을 만듭니다.", keywords: "오늘, 빵, 만들다" },
+{ audio: "audio/11110109S.mp3", text: "비서가 편지를 씁니다.", keywords: "비서, 편지, 쓰다" },
+{ audio: "audio/11110110S.mp3", text: "선생님이 신문을 읽습니다.", keywords: "선생님, 신문, 읽다" },
+{ audio: "audio/11110111S.mp3", text: "어머니가 음악을 듣습니다.", keywords: "어머니, 음악, 듣다" },
+{ audio: "audio/11110112S.mp3", text: "동생이 치마를 가끔 입습니다.", keywords: "동생, 치마, 입다" }
 ];
 
 let currentQuestion = 0;
@@ -91,7 +91,7 @@ let recorder, audioContext, stream;
 let startTime = Date.now();
 let completedQuestions = [];
 
-const unit = "11-7-1 句子跟讀挑戰";
+const unit = "11-11-1 句子跟讀挑戰";
 
 const questionText = document.getElementById("question-text");
 const keywordsDiv = document.getElementById("keywords");
